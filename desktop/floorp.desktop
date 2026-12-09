@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Floorp Browser
+Comment=Secure firefox-based browser
+Terminal=false
+Exec=/home/georg/.local/bin/floorp/floorp-bin
+Type=Application
