@@ -160,3 +160,6 @@ fi
 
 alias tmux="tmux -f $TMUX_CONFIG"
 export PATH="$HOME/.cargo/bin:$PATH"
+
+# Diffblue Agents
+export PATH="/home/georg/.diffblue/agents/cli:$PATH"

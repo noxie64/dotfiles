@@ -9,7 +9,8 @@ hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("rofi -modi emoji -show emoji -config ~/.config/rofi/conf/autumn/config.rasi -no-show-icons"))
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("hyprpicker+ -a -F \"FiraMono Nerd Font Mono\""))
-hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("grim -g \"$(slurp)\" - | swappy -f -"), { release = true })
+local scripts = os.getenv("HOME") .. "/.config/hypr/conf/autumn/hyprland/scripts"
+hl.bind(mainMod .. " + S", hl.dsp.exec_cmd(scripts .. "/screenshot.sh"), { release = true })
 
 -- Window management
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
