@@ -14,3 +14,6 @@
 [submodule "config/nvim"]
 	path = config/nvim
 	url = https://github.com/noxie64/nvim-config.git
+[submodule "wallpapers"]
+	path = wallpapers
+	url = https://github.com/noxie64/wallpapers
